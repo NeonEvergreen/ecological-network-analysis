@@ -1,0 +1,309 @@
+,Group,FeedingMode,MetabolicCategory,TrophicLevel,FeedingType,Mobility,Environment,BodyWeight
+Eutrigla gurnardus,I,predator,ectotherm vertebrate,3.86,carnivorous,4.0,demersal,956.0
+Nephrops norvegicus,I,predator/scavenger,invertebrate,3.46,omnivorous,2.0,benthic,3.02
+Pollachius virens,I,predator,ectotherm vertebrate,3.38,carnivorous,4.0,demersal,32000.0
+Tanais dulongii,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.0074
+Enteromorpha clathrata,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.2816
+Crangon crangon,I,predator/scavenger,invertebrate,2.2,omnivorous,3.0,benthic,0.283
+Antho involvens,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.636
+Pollachius pollachius,I,predator,ectotherm vertebrate,3.43,carnivorous,4.0,benthopelagic,18100.0
+Eumida sanguinea,I,predator,invertebrate,2.25,omnivorous,2.0,benthic,0.301
+Liparis montagui,I,predator,ectotherm vertebrate,3.26,carnivorous,4.0,demersal,52.19
+Cyclopterus lumpus,I,predator,ectotherm vertebrate,2.6,omnivorous,4.0,benthopelagic,9500.0
+Sabellidae,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.636
+Belone belone,I,predator,ectotherm vertebrate,3.42,carnivorous,4.0,pelagic,429.24
+Thalestris,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.00021
+Entelurus aequoreus,I,predator,ectotherm vertebrate,3.23,carnivorous,4.0,demersal,432.0
+Palaemon serratus,I,predator/scavenger,invertebrate,3.21,omnivorous,3.0,benthic,0.00334
+Gammarus salinus,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.00505
+Cheirocratus sundevallii,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,4.01e-05
+Halichoerus grypus,T,predator,endotherm vertebrate,4.64,carnivorous,4.0,land-based,173000.0
+Thalassiosira,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,pelagic,1e-14
+Gobius cruentatus,I,predator,ectotherm vertebrate,3.4,carnivorous,4.0,demersal,23.06
+Janua pagenstecheri,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.000231
+Ammodytes tobianus,I,predator,ectotherm vertebrate,3.27,carnivorous,4.0,demersal,199.09
+Clupea harengus,I,predator,ectotherm vertebrate,3.69,carnivorous,4.0,benthopelagic,1050.0
+Lumbrineris,I,predator,invertebrate,3.22,omnivorous,2.0,benthic,3.02
+Acartia clausi,I,grazer,invertebrate,2.0,herbivorous,4.0,pelagic,0.000172
+Tigriopus brevicornis,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,4.9e-05
+Hyperoplus lanceolatus,I,predator,ectotherm vertebrate,4.75,carnivorous,4.0,demersal,132.91
+Feldmannia,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.0204
+Parajassa pelagica,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.00118
+Himanthalia,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.0204
+Bugula flabellata,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.636
+Anguilla anguilla,I,predator/scavenger,ectotherm vertebrate,3.96,carnivorous/necrovorous,4.0,demersal,6599.0
+Monera,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthopelagic,1e-14
+Pachymatisma,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.636
+Ulva lactuca,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.2816
+Gobius couchi,I,predator,ectotherm vertebrate,3.49,carnivorous,4.0,demersal,78.15
+Phalacrocorax aristotelis,T,predator/scavenger,endotherm vertebrate,4.29,carnivorous,4.0,land-based,2568.73
+Anthopleura ballii,I,predator,invertebrate,3.23,omnivorous,1.0,benthic,0.636
+Trisopterus luscus,I,predator,ectotherm vertebrate,3.72,carnivorous,4.0,benthopelagic,648.07
+Larus marinus,T,predator/scavenger,endotherm vertebrate,4.13,carnivorous,4.0,land-based,2366.98
+Haliclona angulata,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,6.38
+Mycale macilenta,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,25.5
+Scomber scombrus,I,predator,ectotherm vertebrate,3.68,carnivorous,4.0,pelagic,3400.0
+Codium fragile,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.8379
+Spinachia spinachia,I,predator,ectotherm vertebrate,3.33,carnivorous,4.0,benthopelagic,22.36
+Phaeocystis pouchetii,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,pelagic,1e-14
+Haliclona simulans,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,1.94
+Zeugopterus norvegicus,I,predator,ectotherm vertebrate,3.68,carnivorous,4.0,benthopelagic,27.29
+Stenula,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.00118
+Smittoidea amplissima,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.024
+Carcinus maenas,I,predator/scavenger,invertebrate,3.69,omnivorous,2.0,benthic,0.0597
+Lichenopora hispida,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.0173
+Ctenolabrus rupestris,I,predator,ectotherm vertebrate,3.49,carnivorous,4.0,reef-associated,47.15
+Melita hergensis,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.0135
+Maja squinado,I,predator/scavenger,invertebrate,2.78,omnivorous,2.0,benthic,2.72
+Littorina saxatilis,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.0507
+Stenothoe monoculoides,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.00144
+Ophiothrix fragilis,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.776
+Parablennius gattorugine,I,predator,ectotherm vertebrate,2.64,omnivorous,4.0,demersal,514.79
+Myxilla incrustans,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,27.4
+Zeus faber,I,predator,ectotherm vertebrate,3.99,omnivorous,4.0,benthopelagic,58.52
+Caprella fretensis,I,predator,invertebrate,3.23,omnivorous,3.0,benthic,0.00876
+Scyliorhinus canicula,I,predator,ectotherm vertebrate,3.54,carnivorous,4.0,demersal,1360.0
+Temora longicornis,I,grazer,invertebrate,2.0,herbivorous,4.0,pelagic,9.4e-05
+Hyperoplus immaculatus,I,predator,ectotherm vertebrate,3.73,carnivorous,4.0,demersal,166.84
+Haliclona rosea,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,6.38
+Orchomene nana,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.00316
+Terpios fugax,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.148
+Salmo salar,I,predator,ectotherm vertebrate,3.72,carnivorous,4.0,pelagic,50000.0
+Sprattus sprattus,I,predator,ectotherm vertebrate,3.33,carnivorous,4.0,pelagic,33.63
+Larus argentatus,T,predator/scavenger,endotherm vertebrate,4.06,carnivorous,4.0,land-based,2000.0
+Microstomus kitt,I,predator,ectotherm vertebrate,3.5,carnivorous,4.0,demersal,2950.0
+Phtisica marina,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.0346
+Caprella linearis,I,predator,invertebrate,3.26,omnivorous,3.0,benthic,0.0264
+Cordylophora caspia,I,predator,invertebrate,3.05,omnivorous,2.0,benthic,0.636
+Phaeophila,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.0606
+Salmo trutta,I,predator,ectotherm vertebrate,4.11,carnivorous,4.0,benthopelagic,46800.0
+Escharella ventricosa,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.0543
+Asterina phylactica,I,predator/scavenger,invertebrate,2.31,omnivorous,2.0,benthic,0.148
+Zeugopterus punctatus,I,predator,ectotherm vertebrate,3.35,carnivorous,4.0,demersal,347.48
+Cirratulus cirratus,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.932
+Acanthodoris pilosa,I,predator,invertebrate,2.5,omnivorous,2.0,benthic,0.301
+Phalacrocorax carbo,T,predator/scavenger,endotherm vertebrate,4.29,carnivorous,4.0,land-based,4290.37
+Oikopleura dioica,I,grazer,invertebrate,2.0,herbivorous,4.0,pelagic,4.01e-05
+Melita palmata,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.00505
+Molva molva,I,predator,ectotherm vertebrate,3.71,carnivorous,4.0,demersal,45000.0
+Littorina littorea,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.0102
+Arnoglossus laterna,I,predator,ectotherm vertebrate,3.39,carnivorous,4.0,demersal,131.17
+Conger conger,I,predator,ectotherm vertebrate,3.96,carnivorous,4.0,demersal,10100.0
+Syngnathus rostellatus,I,predator,ectotherm vertebrate,3.59,carnivorous,4.0,demersal,216.5
+Thorogobius ephippiatus,I,predator,ectotherm vertebrate,2.56,omnivorous,4.0,demersal,23.56
+Asterina gibbosa,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.0118
+Ascophyllum,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,373.4801
+Scyliorhinus stellaris,I,predator,ectotherm vertebrate,4.45,carnivorous,4.0,reef-associated,12090.78
+Lesueurigobius friesii,I,predator,ectotherm vertebrate,3.4,carnivorous,4.0,demersal,21.4
+Flabellina pellucida,I,predator,invertebrate,3.0,omnivorous,2.0,benthic,0.0118
+Patina pellucida,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.0216
+Littorina obtusata,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.00405
+Corvus corone,T,predator/scavenger,endotherm vertebrate,3.0,carnivorous/necrovorous,4.0,land-based,989.11
+Caprella acanthifera,I,predator,invertebrate,3.26,omnivorous,3.0,benthic,0.029
+Bougainvillea,I,predator,invertebrate,3.05,omnivorous,4.0,benthic,0.0074
+Schizoporella unicornis,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.0543
+Chaetomorpha linum,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.2816
+Archidoris pseudoargus,I,predator,invertebrate,3.0,omnivorous,2.0,benthic,0.932
+Merlangius,I,predator,ectotherm vertebrate,2.97,omnivorous,4.0,benthopelagic,3110.0
+Colomastix pusilla,I,predator,invertebrate,3.0,omnivorous,3.0,benthic,0.00118
+Taurulus bubalis,I,predator,ectotherm vertebrate,3.39,carnivorous,4.0,demersal,240.63
+Pagurus prideauxi,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.0102
+Coryphella pedata,I,predator,invertebrate,3.02,omnivorous,2.0,benthic,0.0346
+Ampelisca brevicornis,I,grazer,invertebrate,2.0,herbivorous/detrivorous,4.0,benthic,0.0074
+Echinocardium cordatum,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.257
+Jania rubens,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,
+Tigriopus californicus,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,5.88e-05
+Halichondria bowerbanki,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,4.35
+Botrylloides,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.0543
+Philine aperta,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.0507
+Dercitus,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.148
+Metridium senile,I,predator,invertebrate,2.97,omnivorous,1.0,benthic,3.02
+Nassarius incrassatus,I,predator,invertebrate,3.0,omnivorous,2.0,benthic,0.0074
+Eulalia,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,1.49
+Cladophora albida,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.0204
+Pagurus bernhardus,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.0701
+Crystallogobius linearis,I,predator,ectotherm vertebrate,3.26,carnivorous,4.0,demersal,1.08
+Platichthys flesus,I,predator,ectotherm vertebrate,3.41,carnivorous,4.0,demersal,14000.0
+Scophthalmus rhombus,I,predator,ectotherm vertebrate,4.16,carnivorous,4.0,demersal,8000.0
+Cladophora rupestris,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.0044
+Limanda limanda,I,predator,ectotherm vertebrate,3.42,carnivorous,4.0,demersal,1000.0
+Gitana sarsi,I,predator/scavenger,invertebrate,3.26,omnivorous,3.0,benthic,0.000432
+Lipophrys pholis,I,predator,ectotherm vertebrate,2.2,carnivorous,4.0,demersal,251.1
+Caryophyllia smithii,I,predator,invertebrate,3.05,omnivorous,1.0,benthic,0.0216
+Iphimedia minuta,I,predator/scavenger,invertebrate,3.0,omnivorous,3.0,benthic,0.00173
+Littorina neritoides,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.0118
+Hyperia galba,I,predator/scavenger,invertebrate,3.14,omnivorous,3.0,benthic,0.0074
+Symphodus melops,I,predator,ectotherm vertebrate,3.23,carnivorous,4.0,reef-associated,235.21
+Fritillaria borealis,I,grazer,invertebrate,2.0,herbivorous,4.0,pelagic,0.0928
+Ciliata mustela,I,predator,ectotherm vertebrate,3.26,carnivorous,4.0,demersal,100.0
+Corophium bonnellii,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.0173
+Thyasira flexuosa,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.00505
+Plakortis simplex,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,1.94
+Ceramium diaphanum,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.5051
+Crisia denticulata,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.0346
+Stilophora,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.0729
+Gelidium,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,pelagic,
+Botryllus schlosseri,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.0317
+Asparagopsis armata,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.2816
+Anemonia sulcata,T,predator,invertebrate,3.21,omnivorous,2.0,benthic,0.0928
+Squatina,T,predator,ectotherm vertebrate,4.36,carnivorous,4.0,demersal,20324.5
+Pholis gunnellus,I,predator,ectotherm vertebrate,3.3,carnivorous,4.0,demersal,71.2
+Luidia ciliaris,I,predator/scavenger,invertebrate,3.26,omnivorous,2.0,benthic,6.38
+Venus gallina striatula,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.0928
+Myoxocephalus scorpius,I,predator,ectotherm vertebrate,4.0,carnivorous,4.0,demersal,16048.0
+Oithona nana,I,grazer,invertebrate,2.0,herbivorous,4.0,pelagic,0.0123
+Verruca stroemia,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.00316
+Cladophora sericea,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.0087
+Corophium acutum,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.000944
+Lissoclinum perforatum,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.0507
+Lutra lutra,T,predator,endotherm vertebrate,4.5,carnivorous,4.0,land-based,10100.0
+Cepola macrophthalma,I,predator,ectotherm vertebrate,3.22,carnivorous,4.0,demersal,34.32
+Corophium sextonae,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.00144
+Raja clavata,I,predator,ectotherm vertebrate,2.91,omnivorous,4.0,demersal,2014.83
+Coryphoblennius galerita,I,predator,ectotherm vertebrate,3.24,carnivorous,4.0,demersal,3.92
+Scrupocellaria reptans,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.00933
+Microdeutopus chelifer,I,grazer,invertebrate,2.0,herbivorous/detrivorous,4.0,benthic,0.00253
+Liocarcinus corrugatus,I,predator/scavenger,invertebrate,3.47,omnivorous,2.0,benthic,0.636
+Hyas araneus,I,predator/scavenger,invertebrate,3.26,omnivorous,2.0,benthic,0.704
+Gobiusculus flavescens,I,predator,ectotherm vertebrate,3.19,carnivorous,4.0,demersal,2.27
+Atherina presbyter,I,predator,ectotherm vertebrate,2.78,omnivorous,4.0,pelagic,60.92
+Centropages typicus,I,grazer,invertebrate,2.0,herbivorous,4.0,pelagic,0.000108
+Lovenella producta,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,3.21e-05
+Aphia minuta,I,predator,ectotherm vertebrate,3.34,carnivorous,4.0,pelagic,1.08
+Calanus helgolandicus,I,grazer,invertebrate,2.0,herbivorous,4.0,pelagic,0.000138
+Hyale perieri,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.003
+Haliclona cinerea,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,6.38
+Hyale stebbingi,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.00284
+Hyale pontica,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.00341
+Hyas coarctatus,I,predator/scavenger,invertebrate,3.26,omnivorous,2.0,benthic,0.225
+Gaidropsarus mediterraneus,I,predator,ectotherm vertebrate,3.35,carnivorous,4.0,demersal,555.32
+Celleporella hyalina,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.0074
+Pseudocalanus elongatus,I,grazer,invertebrate,2.25,herbivorous,4.0,pelagic,8.13e-05
+Jassa marmorata,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.00232
+Solea solea,I,predator,ectotherm vertebrate,3.43,carnivorous,4.0,demersal,4667.8
+Prosuberites epiphytum,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,1.49
+Callopora lineata,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.00807
+Homarus gammarus,I,predator/scavenger,invertebrate,3.93,omnivorous,2.0,benthic,18.7
+Neanthes virens,I,predator,invertebrate,3.64,omnivorous,2.0,benthic,0.377
+Sphacelaria cirrosa,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.0204
+Dysidea pallescens,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.00276
+Galathea squamifera,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.257
+Fucus serratus,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,27.0
+Electra pilosa,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.0074
+Gobius niger,I,predator,ectotherm vertebrate,2.15,omnivorous,4.0,demersal,5.39
+Callopora craticula,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.00793
+Pleuronectes platessa,I,predator,ectotherm vertebrate,3.47,carnivorous,4.0,demersal,7000.0
+Paracalanus parvus,I,predator,invertebrate,2.91,omnivorous,4.0,pelagic,0.00019
+Calycella syringa,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.00113
+Ectocarpus siliculosus,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.2816
+Microcalanus,I,predator,invertebrate,2.0,omnivorous,4.0,pelagic,3.21e-05
+Oithona helgolandica,I,predator,invertebrate,2.97,carnivorous,4.0,pelagic,0.00037
+Ectocarpus confervoides,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.0204
+Gobius paganellus,I,predator,ectotherm vertebrate,3.53,carnivorous,4.0,demersal,70.19
+Centrolabrus exoletus,I,predator,ectotherm vertebrate,4.03,carnivorous,4.0,reef-associated,47.15
+Dicata odhneri,I,predator,invertebrate,3.41,omnivorous,2.0,benthic,0.00876
+Morchellium argus,T,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.636
+Gammaropsis maculata,I,predator,invertebrate,3.14,omnivorous,3.0,benthic,0.00505
+Leucothoe incisa,I,grazer,invertebrate,2.0,herbivorous,3.0,pelagic,0.00239
+Podocerus variegatus,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.0346
+Apherusa jurinei,I,grazer,invertebrate,2.0,herbivorous,3.0,benthic,0.00149
+Polysiphonia urceolata,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.0204
+Calanus,I,predator,invertebrate,3.14,omnivorous,4.0,pelagic,0.00021
+Hymedesmia paupertas,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.00118
+Metridia lucens,I,grazer,invertebrate,2.25,herbivorous,4.0,pelagic,0.000944
+Chondrus crispus,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.0606
+Leucothoe lilljeborgi,I,grazer,invertebrate,2.0,herbivorous,3.0,pelagic,0.0074
+Cancer pagurus,I,predator/scavenger,invertebrate,3.84,omnivorous,2.0,benthic,0.533
+Callionymus lyra,I,predator,ectotherm vertebrate,3.39,carnivorous,4.0,demersal,14.78
+Mullus surmuletus,I,predator,ectotherm vertebrate,3.08,omnivorous,4.0,demersal,1000.0
+Trisopterus minutus,I,predator,ectotherm vertebrate,3.73,carnivorous,4.0,benthopelagic,1501.85
+Cribrilina punctata,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.0212
+Cribrilina cryptooecium,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.0249
+Nitzschia closterium,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,pelagic,1e-14
+Dictyota dichotoma,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.2816
+Escharella variolosa,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.0439
+Echinus esculentus,I,predator/scavenger,invertebrate,2.48,omnivorous,2.0,benthic,0.636
+Cerithiopsis tubercularis,I,predator,invertebrate,3.0,omnivorous,2.0,benthic,0.00239
+Asterias rubens,I,predator/scavenger,invertebrate,3.23,omnivorous,2.0,benthic,3.02
+Chorizopora brongniartii,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.0078
+Podon intermedius,I,predator,invertebrate,2.97,omnivorous,4.0,pelagic,5.88e-05
+Enteromorpha compressa,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,1.008
+Henricia oculata,I,predator/scavenger,invertebrate,3.0,omnivorous,2.0,benthic,0.776
+Sardina pilchardus,I,predator,ectotherm vertebrate,2.33,omnivorous,4.0,pelagic,76.65
+Corynactis viridis,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.0118
+Polycera quadrilineata,I,predator,invertebrate,3.0,omnivorous,2.0,benthic,0.119
+Hediste diversicolor,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,2.72
+Caprella penantis,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.00876
+Jassa falcata,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.00239
+Limacia,I,predator,invertebrate,3.0,omnivorous,2.0,benthic,0.0216
+Orchestia mediterranea,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.000776
+Evadne nordmanni,I,predator,invertebrate,2.97,omnivorous,4.0,pelagic,9.4e-05
+Gaidropsarus vulgaris,I,predator,ectotherm vertebrate,3.52,carnivorous,4.0,demersal,1972.3
+Adalaria,I,predator,invertebrate,3.0,omnivorous,2.0,benthic,0.0154
+Ocenebra erinacea,I,predator,invertebrate,3.12,omnivorous,2.0,benthic,0.148
+Psammechinus miliaris,I,predator/scavenger,invertebrate,2.59,omnivorous,2.0,benthic,0.636
+Akera bullata,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.181
+Pagellus bogaraveo,I,predator,ectotherm vertebrate,2.84,omnivorous,4.0,benthopelagic,4000.0
+Falkenbergia hillebrandii,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.0499
+Filicrisia geniculata,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.0216
+Amphilochus,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.00123
+Hyalodiscus stelliger,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,pelagic,1e-14
+Apherusa bispinosa,I,grazer,invertebrate,2.0,herbivorous,3.0,benthic,0.00173
+Mytilus galloprovincialis,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.257
+Lepadogaster candolii,I,predator,ectotherm vertebrate,3.24,omnivorous,4.0,demersal,12.11
+Tryphosella sarsi,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.000348
+Mycale contarenii,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,18.7
+Pandalus montagui,I,predator/scavenger,invertebrate,3.24,omnivorous,2.0,benthic,1.71
+Urothoe elegans,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.000816
+Zaus spinatus,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,8.13e-05
+Leucosolenia complicata,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,0.00505
+Xantho incisus,I,predator/scavenger,invertebrate,3.46,omnivorous,2.0,benthic,0.0264
+Metaphoxus fultoni,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.000699
+Chelon labrosus,I,predator,ectotherm vertebrate,2.71,omnivorous,4.0,demersal,4500.0
+Venus fasciata,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.0346
+Skeletonema costatum,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,pelagic,1e-14
+Mytilus edulis,I,predator,invertebrate,2.92,omnivorous,2.0,benthic,0.776
+Lanice conchilega,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,4.35
+Cetorhinus maximus,T,grazer,ectotherm vertebrate,3.34,carnivorous,4.0,pelagic,4000000.0
+Abra alba,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.00173
+Iphimedia nexa,I,predator/scavenger,invertebrate,3.0,omnivorous,3.0,benthic,0.00876
+Iphimedia perplexa,I,predator/scavenger,invertebrate,3.0,omnivorous,3.0,benthic,0.00316
+Enteromorpha intestinalis,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.3189
+Leptocheirus tricristatus,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.000737
+Leptocheirus hirsutimanus,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.00118
+Leptocheirus pectinatus,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.000737
+Onchidoris bilamellata,I,predator,invertebrate,3.57,omnivorous,2.0,benthic,0.0928
+Patella vulgata,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.0507
+Paracentrotus lividus,I,grazer,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.267
+Cladophora dalmatica,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.1029
+Cerastoderma edule,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.0507
+Balistes capriscus,I,predator,ectotherm vertebrate,3.34,carnivorous,4.0,reef-associated,6150.0
+Trachurus trachurus,I,predator,ectotherm vertebrate,2.97,omnivorous,4.0,pelagic,2000.0
+Orchomene humilis,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.00118
+Bonnemaisonia hamifera,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.5051
+Laurencia,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.0118
+Psetta maxima,I,predator,ectotherm vertebrate,2.66,omnivorous,4.0,demersal,25000.0
+Ardea,T,predator/scavenger,endotherm vertebrate,4.47,carnivorous,4.0,land-based,4009.69
+Chthamalus stellatus,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.0102
+Plumularia setacea,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.301
+Polynoidae,I,predator,invertebrate,3.2,omnivorous,2.0,benthic,0.636
+Galathea strigosa,I,predator/scavenger,invertebrate,2.49,omnivorous,3.0,benthic,0.932
+Gammarellus angulosus,I,predator,invertebrate,2.29,omnivorous,3.0,benthic,0.0118
+Pecten maximus,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,1.1
+Elminius modestus,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.0118
+Hippocampus hippocampus,T,predator,ectotherm vertebrate,3.24,carnivorous,4.0,demersal,5.06
+Cliona celata,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,18.7
+Mycale,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,1.0,benthic,18.7
+Orchestia,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.000944
+Microjassa cumbrensis,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.000375
+Codium vermilara,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,0.6235
+Fucus vesiculosus,B,primaryproducer,primaryproducer,1.0,primaryproducer,1.0,benthic,27.0
+Obelia geniculata,I,suspension-feeder,invertebrate,2.0,herbivorous/detrivorous,2.0,benthic,0.148
+Marthasterias glacialis,I,predator/scavenger,invertebrate,3.77,omnivorous,2.0,benthic,0.273
+Circeis armoricana,I,predator,invertebrate,2.33,omnivorous,2.0,benthic,0.0118
+Syngnathus acus,I,predator,ectotherm vertebrate,3.27,carnivorous,4.0,demersal,2.69
+Ampelisca diadema,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.00617
+Themisto,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.00807
+Hyale prevostii,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.00433
+Labrus bergylta,I,predator,ectotherm vertebrate,2.95,omnivorous,4.0,reef-associated,4350.0
+Liljeborgia kinahani,I,grazer,invertebrate,2.0,herbivorous/detrivorous,3.0,benthic,0.000138
